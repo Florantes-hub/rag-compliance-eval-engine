@@ -5,6 +5,7 @@
 ![FastAPI](https://shields.io)
 ![ChromaDB](https://shields.io)
 
+
 A production-style **Retrieval-Augmented Generation (RAG) & Adversarial Compliance Evaluation Engine** built with **Python, FastAPI, ChromaDB, Pydantic, and the Google Gemini API**.
 
 Designed for regulated financial and clinical operations, this service retrieves exact policy clauses via vector embeddings, enforces strict Pydantic JSON output schemas, defends against prompt-injection attacks, and runs automated red-team compliance benchmarks on every commit via **GitHub Actions CI**.
